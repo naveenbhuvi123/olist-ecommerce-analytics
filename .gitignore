@@ -1,0 +1,9 @@
+﻿*.csv
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+Thumbs.db
